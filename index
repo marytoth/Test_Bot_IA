@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ChatBot IA Básico</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f2f2f2; }
+        #chat { width: 100%; height: 300px; overflow-y: auto; padding: 10px; background: white; border: 1px solid #ccc; }
+        .msg { margin: 10px 0; }
+        .user { font-weight: bold; color: #0077cc; }
+        .bot { font-weight: bold; color: green; }
+    </style>
+</head>
+<body>
+
+<h2>ChatBot </h2>
+
+<div id="chat"></div>
+
+<input id="input" type="text" placeholder="Escribe un mensaje..." style="width:80%">
+<button onclick="sendMessage()">Enviar</button>
+
+<!-- Importar archivo JS -->
+<script src="chat.js"></script>
+
+</body>
+</html>
